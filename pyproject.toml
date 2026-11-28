@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aspmseeker"
+version = "1.0.0"
+description = "AspmSeeker — one-command application security posture audit (dependencies, secrets, IaC, SAST-lite). Stdlib only, offline."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "CyberBoy50" }]
+
+[project.scripts]
+aspm = "aspmseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aspmseeker*"]

